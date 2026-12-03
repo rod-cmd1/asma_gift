@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> إهداء   </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              950: '#160729',
+              900: '#1e0b36',
+              800: '#2d124d',
+              700: '#411b6e',
+              600: '#582791',
+            },
+            champagne: {
+              600: '#9e7f1f',
+              500: '#d4af37',
+              400: '#e2c35c',
+              300: '#ebd488',
+              200: '#f3e5ab',
+              100: '#faf3d6',
+            }
+          },
+          fontFamily: {
+            tajawal: ['Tajawal', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: #5d358e;
+      color: #faf3d6;
+      overflow-x: hidden;
+    }
+
+    .font-quran {
+      font-family: 'Amiri', serif;
+    }
+
+    /* خلفية موف ملكي بنقوش هندسية إسلامية هادئة */
+    .islamic-royal-bg {
+      background-color: #381a5a;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.16) 0%, transparent 52%),
+        radial-gradient(circle at 12% 35%, rgba(88, 39, 145, 0.35) 0%, transparent 45%),
+        radial-gradient(circle at 88% 75%, rgba(212, 175, 55, 0.10) 0%, transparent 45%),
+        url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M40 0L51.7 28.3L80 40L51.7 51.7L40 80L28.3 51.7L0 40L28.3 28.3Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    @keyframes shimmerGold {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    @keyframes floatGentle {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes revealUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .gold-shimmer-text {
+      background: linear-gradient(115deg, #f3e5ab 0%, #d4af37 32%, #fff8dc 50%, #d4af37 68%, #f3e5ab 100%);
+      background-size: 220% 220%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmerGold 5.5s ease-in-out infinite;
+    }
+
+    .float-emblem {
+      animation: floatGentle 4.8s ease-in-out infinite;
+    }
+
+    .reveal-1 { animation: revealUp 0.75s ease-out 0.05s both; }
+    .reveal-2 { animation: revealUp 0.75s ease-out 0.2s both; }
+  </style>
+</head>
+<body class="islamic-royal-bg min-h-screen relative selection:bg-champagne-500 selection:text-royal-950">
+
+  <!-- شاشة البداية -->
+  <div id="welcomeOverlay" class="fixed inset-0 z-50 islamic-royal-bg flex items-center justify-center px-6 transition-opacity duration-500">
+    <div class="max-w-md w-full text-center space-y-6 rounded-[2rem] bg-royal-900/90 border border-champagne-500/45 p-8 shadow-[0_25px_70px_rgba(0,0,0,0.6)] relative">
+      <div class="pointer-events-none absolute inset-2.5 rounded-[1.5rem] border border-champagne-200/15"></div>
+
+      <div class="float-emblem mx-auto w-20 h-20 rounded-full bg-gradient-to-b from-royal-800 to-royal-950 border-2 border-champagne-500/60 flex items-center justify-center shadow-[0_0_35px_rgba(212,175,55,0.25)]">
+        <svg viewBox="0 0 64 64" class="w-11 h-11" fill="none" aria-hidden="true">
+          <path d="M18 23L22 12L32 19L42 12L46 23H18Z" fill="#d4af37" stroke="#f3e5ab" stroke-width="1.3" stroke-linejoin="round" />
+          <circle cx="22" cy="10.5" r="1.6" fill="#f3e5ab" />
+          <circle cx="32" cy="16.5" r="1.8" fill="#f3e5ab" />
+          <circle cx="42" cy="10.5" r="1.6" fill="#f3e5ab" />
+          <path d="M12 30C18 28 26 29 32 33C38 29 46 28 52 30V48C46 46 38 47 32 51C26 47 18 46 12 48V30Z" fill="#2d124d" stroke="#d4af37" stroke-width="2" stroke-linejoin="round" />
+          <path d="M32 33V51" stroke="#f3e5ab" stroke-width="1.6" />
+        </svg>
+      </div>
+
+      <div class="space-y-2 relative">
+        <h2 class="font-quran text-3xl font-bold gold-shimmer-text leading-snug">
+          إلى <span id="overlayName">أسماء</span>
+        </h2>
+        <p class="text-sm text-champagne-100/80">
+          اضغطي لفتح البطاقة 
+        </p>
+      </div>
+
+      <button
+        id="enterGiftBtn"
+        type="button"
+        onclick="openGiftWithDua()"
+        class="relative w-full py-3.5 px-6 rounded-full bg-gradient-to-l from-champagne-600 via-champagne-500 to-champagne-300 text-royal-950 font-extrabold text-base shadow-[0_0_28px_rgba(212,175,55,0.45)] hover:scale-[1.02] active:scale-95 transition cursor-pointer"
+      >
+        افتحي الإهداء 
+      </button>
+    </div>
+  </div>
+
+  <!-- ملف صوت الدعاء (ضعي رابط ملفك الصوتي في src مثل: dua.mp3) -->
+  <audio id="duaAudio" preload="auto" src="dua.mp3"></audio>
+
+  <!-- طبقة ذرات الذهب المتلألئة عند فتح الصفحة -->
+  <canvas id="goldConfettiCanvas" class="pointer-events-none fixed inset-0 z-40 w-full h-full"></canvas>
+
+  <!-- الحاوية الرئيسية للصفحة -->
+  <main id="mainContent" class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 pt-10 pb-14 space-y-8 sm:space-y-10 opacity-0 transition-opacity duration-700">
+
+    <!-- ١. القسم الافتتاحي (Hero Section) -->
+    <header class="reveal-1 text-center space-y-5 pt-2">
+      <!-- شعار التاج والمصحف المذهب -->
+      <div class="float-emblem mx-auto w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-b from-royal-800 to-royal-950 border-2 border-champagne-500/60 shadow-[0_0_45px_rgba(212,175,55,0.24)] flex items-center justify-center relative">
+        <div class="absolute inset-1.5 rounded-full border border-champagne-200/20"></div>
+        <svg viewBox="0 0 64 64" class="w-14 h-14 sm:w-16 sm:h-16" fill="none" aria-hidden="true">
+          <!-- تاج الوقار -->
+          <path d="M18 23L22 12L32 19L42 12L46 23H18Z" fill="#d4af37" stroke="#f3e5ab" stroke-width="1.3" stroke-linejoin="round" />
+          <circle cx="22" cy="10.5" r="1.6" fill="#f3e5ab" />
+          <circle cx="32" cy="16.5" r="1.8" fill="#f3e5ab" />
+          <circle cx="42" cy="10.5" r="1.6" fill="#f3e5ab" />
+          <!-- مصحف مفتوح -->
+          <path d="M12 30C18 28 26 29 32 33C38 29 46 28 52 30V48C46 46 38 47 32 51C26 47 18 46 12 48V30Z" fill="#2d124d" stroke="#d4af37" stroke-width="2" stroke-linejoin="round" />
+          <path d="M32 33V51" stroke="#f3e5ab" stroke-width="1.6" />
+          <path d="M17 35C21 34 25 34.8 28 36.5M17 40C21 39 25 39.8 28 41.5M47 35C43 34 39 34.8 36 36.5M47 40C43 39 39 39.8 36 41.5" stroke="#ebd488" stroke-width="1.3" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- شارة التهنئة -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-800/80 border border-champagne-500/40 text-champagne-200 text-xs sm:text-sm font-bold tracking-wide shadow-md">
+        <span>✦</span>
+        <span>مُباركٌ لَكِ ختم كتاب الله </span>
+        <span>✦</span>
+      </div>
+
+      <!-- العنوان الرئيسي واسم المحتفى بها -->
+      <div class="space-y-2">
+        <p class="text-champagne-300/90 text-base sm:text-lg font-medium">
+          بكلِّ الفخرِ والبهجةِ 
+        </p>
+        <h1 class="font-quran text-3xl sm:text-5xl md:text-[3.35rem] font-bold gold-shimmer-text leading-snug py-1">
+           إلى حافظة كِتابِ اللهِ: <span id="recipientNameHero">أسماء</span>
+        </h1>
+      </div>
+
+      <!-- الآية الكريمة -->
+      <div class="max-w-xl mx-auto rounded-3xl bg-royal-950/65 border border-champagne-500/30 px-5 py-4 sm:px-8 sm:py-5 shadow-inner">
+        <p class="font-quran text-2xl sm:text-3xl text-champagne-200 leading-loose">
+          مبارك لكِ ثلاثون نورًا 
+        </p>
+      </div>
+    </header>
+
+    <!-- ٢. بطاقة الثناء والاحتفاء بمثابرتها -->
+    <section aria-label="كلمة تهنئة" class="reveal-2 relative rounded-[2rem] bg-gradient-to-b from-royal-800/85 to-royal-900/95 border border-champagne-500/40 p-6 sm:p-9 shadow-[0_20px_50px_rgba(0,0,0,0.45)] overflow-hidden">
+      <!-- إطار داخلي رفيع -->
+      <div class="pointer-events-none absolute inset-2.5 rounded-[1.5rem] border border-champagne-200/15"></div>
+
+      <div class="relative space-y-5 text-center sm:text-right">
+        <div class="flex items-center justify-center sm:justify-start gap-2.5 text-champagne-400">
+          <span class="w-8 h-[1px] bg-champagne-500/60"></span>
+          <span class="text-xs sm:text-sm font-bold tracking-wider">ثَباتٌ يَليقُ بِأهلِ القُرآن</span>
+          <span class="w-8 h-[1px] bg-champagne-500/60 sm:hidden"></span>
+        </div>
+
+        <h2 class="font-quran text-2xl sm:text-3xl font-bold text-champagne-200 leading-relaxed">
+           <span id="recipientNameTribute" class="text-champagne-400">أسماء</span>.. هَنيئًا لِقلبٍ صَبرَ وثابَرَ حتّى أتمَّ النُّور
+        </h2>
+
+        <div class="space-y-4 text-champagne-100/95 text-base sm:text-lg leading-loose font-normal">
+          <p>
+            لم يكن طريقُ الحفظِ والمُراجعةِ مجرّدَ خطواتٍ عابرة، بل كان قصةَ <strong class="text-champagne-300 font-bold">مُثابرةٍ صادقةٍ وعزيمةٍ لا تلين</strong>؛ واصلتِ فيها السّيرَ بهدوءٍ وإتقانٍ رغم مشاغلِ الحياةِ وتقلّباتِ الأيام، فكنتِ لنا أروعَ مثالٍ في الصّبرِ والهمّةِ العالية.
+          </p>
+          <p>
+            هنيئًا لكِ هذا الشّرفُ العظيمُ الذي اصطفاكِ اللهُ به، وهنيئًا لوالديكِ تاجُ الوقارِ الذي يُضيءُ بهما يومَ القيامة. جعلَ اللهُ القرآنَ العظيمَ ربيعَ قلبكِ، ونورَ دربكِ، وشفيعًا لكِ في الدّنيا والآخرة.
+          </p>
+        </div>
+<div class="rounded-2xl bg-royal-950/70 border border-champagne-500/25 py-3 px-2 text-center">
+            <p class="font-quran text-lg sm:text-xl font-bold text-champagne-300">من أختك في الله</p>
+            <p class="text-[11px] sm:text-xs text-champagne-100/75 mt-0.5">ردينة الشريف  </p>
+          </div>
+       
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // قراءة الاسم من الرابط إذا كان ممرراً (?name=...) وإلا يبقى «فلانة»
+    (function applyRecipientName() {
+      const params = new URLSearchParams(window.location.search);
+      const rawName = (params.get('name') || '').trim();
+      const finalName = rawName || 'أسماء';
+      ['overlayName', 'recipientNameHero', 'recipientNameTribute'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = finalName;
+      });
+    })();
+
+    // تشغيل صوت الدعاء عند ضغط زر البداية
+    function openGiftWithDua() {
+      const audio = document.getElementById('duaAudio');
+      if (audio) {
+        audio.currentTime = 0;
+        audio.play().catch(() => {});
+      }
+
+      const overlay = document.getElementById('welcomeOverlay');
+      const main = document.getElementById('mainContent');
+
+      overlay.classList.add('opacity-0', 'pointer-events-none');
+      main.classList.remove('opacity-0');
+      main.classList.add('opacity-100');
+
+      startGoldSparkles();
+
+      setTimeout(() => {
+        overlay.remove();
+      }, 550);
+    }
+
+    // ذرات ذهب خفيفة عند فتح البطاقة
+    function startGoldSparkles() {
+      const canvas = document.getElementById('goldConfettiCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      const particles = Array.from({ length: 48 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * canvas.height * 0.6,
+        r: 2 + Math.random() * 3.5,
+        vy: 1.2 + Math.random() * 2.2,
+        vx: -0.8 + Math.random() * 1.6,
+        alpha: 0.9,
+        color: Math.random() > 0.4 ? '#d4af37' : '#f3e5ab'
+      }));
+
+      let frame = 0;
+      function draw() {
+        frame++;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        let alive = false;
+        for (const p of particles) {
+          p.x += p.vx + Math.sin(frame * 0.04 + p.r) * 0.4;
+          p.y += p.vy;
+          if (frame > 95) p.alpha -= 0.015;
+
+          if (p.alpha > 0 && p.y < canvas.height + 20) {
+            alive = true;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.alpha);
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+        }
+
+        if (alive) {
+          requestAnimationFrame(draw);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          window.removeEventListener('resize', resize);
+        }
+      }
+      draw();
+    }
+  </script>
+</body>
+</html>
